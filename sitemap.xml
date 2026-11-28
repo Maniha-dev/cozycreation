@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://www.yourdomain.com/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <image:image><image:loc>https://www.yourdomain.com/p/1.jpg</image:loc><image:title>Pink Butterfly Cake</image:title></image:image>
+    <image:image><image:loc>https://www.yourdomain.com/p/2.jpg</image:loc><image:title>Blue Butterfly Cake</image:title></image:image>
+    <image:image><image:loc>https://www.yourdomain.com/p/3.jpg</image:loc><image:title>Ivory Bow Cake</image:title></image:image>
+    <image:image><image:loc>https://www.yourdomain.com/p/4.jpg</image:loc><image:title>Dholki Celebration Cake</image:title></image:image>
+    <image:image><image:loc>https://www.yourdomain.com/p/5.jpg</image:loc><image:title>Red Velvet Heart Cake</image:title></image:image>
+    <image:image><image:loc>https://www.yourdomain.com/p/6.jpg</image:loc><image:title>Red Ribbon Birthday Cake</image:title></image:image>
+  </url>
+  <url>
+    <loc>https://www.yourdomain.com/products.html</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+</urlset>
